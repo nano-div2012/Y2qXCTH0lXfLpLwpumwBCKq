@@ -1,6 +1,13 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
-  "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "appName": "Garena",
+  "packageName": "com.web2apk.garena45e0",
+  "orientation": "landscape",
+  "permissions": [
+    "notification",
+    "video",
+    "audio",
+    "file_manager",
+    "wifi_state",
+    "wake_lock"
+  ]
 }
